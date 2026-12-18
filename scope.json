@@ -1,0 +1,1 @@
+{"allowed_orgs":["kubernetes"],"allowed_repos":["kubernetes/kubernetes"],"dco_signoff":true,"denied_categories":["community","container-escape","linux-kernel","external-dependency","etcd","third-party-cloud"],"denied_paths":["vendor/","third_party/"],"max_files_per_patch":10,"min_severity_to_submit":"medium","requires_merge":true,"reward_reference_usd":[100,1000]}
